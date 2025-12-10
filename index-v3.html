@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A2Z Travel LLC | Travel Advisor</title>
+    <meta name="description" content="A to Z travel planning for your bucket list trips. Live to travel! Cruises | Resorts | Small-Group Tours | Custom Itineraries A2Z Travel LLC">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./output.css">
+    
+    <style>
+        .font-heading { font-family: "Merriweather", serif; }
+        .font-body { font-family: "Open Sans", sans-serif; }
+        body { font-family: "Open Sans", sans-serif; }
+    </style>
+</head>
+<body class="font-body">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <img src="logo.png" alt="A2Z Travel LLC" class="h-8 w-auto">
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="text-gray-900 hover:text-primary px-3 py-2 font-semibold">Home</a>
+                        <a href="#services" class="text-gray-700 hover:text-primary px-3 py-2 font-semibold">Services</a>
+                        <a href="#about" class="text-gray-700 hover:text-primary px-3 py-2 font-semibold">About</a>
+                        <a href="#contact" class="bg-primary text-white px-6 py-2 rounded-full hover:bg-opacity-90 font-semibold">Contact</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-gray-900 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-gray-900 font-semibold">Home</a>
+                <a href="#services" class="block px-3 py-2 text-gray-700 font-semibold">Services</a>
+                <a href="#about" class="block px-3 py-2 text-gray-700 font-semibold">About</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 font-semibold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Asymmetric Floating Card -->
+    <section id="home" class="relative min-h-screen bg-cover bg-center bg-no-repeat" style="background-image: url('hero-v3.jpg');">
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+        
+        <!-- Asymmetric floating content -->
+        <div class="relative z-10 min-h-screen flex items-center">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <!-- Main content - offset position -->
+                    <div class="lg:col-span-7 lg:col-start-2">
+                        <div class="bg-white bg-opacity-95 backdrop-blur-sm p-8 lg:p-12 rounded-2xl shadow-2xl transform lg:-rotate-1">
+                            <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                                A to Z Travel Planning
+                            </h1>
+                            <p class="text-xl md:text-2xl text-gray-700 mb-8 leading-relaxed">
+                                For your bucket list trips. <span class="text-primary font-semibold">Live to travel!</span>
+                            </p>
+                            <div class="flex flex-wrap gap-4 mb-8">
+                                <span class="bg-accent text-white px-4 py-2 rounded-full font-semibold">Cruises</span>
+                                <span class="bg-secondary text-white px-4 py-2 rounded-full font-semibold">Resorts</span>
+                                <span class="bg-primary text-white px-4 py-2 rounded-full font-semibold">Small-Group Tours</span>
+                            </div>
+                            <button class="bg-primary text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-opacity-90 transform hover:scale-105 transition-all duration-300">
+                                Start Planning Your Trip
+                                <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Floating card element -->
+                    <div class="lg:col-span-4 lg:col-start-9 hidden lg:block">
+                        <div class="bg-white p-6 rounded-xl shadow-xl transform rotate-3 hover:rotate-1 transition-transform duration-300">
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-primary mb-2">15+</div>
+                                <div class="text-gray-700 font-semibold">Years Experience</div>
+                            </div>
+                            <div class="mt-6 space-y-3">
+                                <div class="flex items-center text-sm text-gray-600">
+                                    <i class="fas fa-check-circle text-accent mr-2"></i>
+                                    Custom Itineraries
+                                </div>
+                                <div class="flex items-center text-sm text-gray-600">
+                                    <i class="fas fa-check-circle text-accent mr-2"></i>
+                                    24/7 Support
+                                </div>
+                                <div class="flex items-center text-sm text-gray-600">
+                                    <i class="fas fa-check-circle text-accent mr-2"></i>
+                                    Best Price Guarantee
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
+            <i class="fas fa-chevron-down text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- Services Section - Interactive Dashboard Preview -->
+    <section id="services" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                    Your Travel Dreams, Our Expertise
+                </h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto">
+                    From luxury cruises to exotic resorts, we handle every detail of your journey
+                </p>
+            </div>
+
+            <!-- Dashboard Preview with Callouts -->
+            <div class="relative bg-white rounded-2xl shadow-2xl p-8 lg:p-12">
+                <!-- Mock Dashboard Interface -->
+                <div class="bg-gray-900 rounded-xl p-6 mb-8">
+                    <div class="flex items-center mb-4">
+                        <div class="flex space-x-2">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                        </div>
+                        <div class="ml-4 text-white font-semibold">A2Z Travel Planning Dashboard</div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="bg-primary bg-opacity-20 p-4 rounded-lg">
+                            <div class="text-primary text-2xl font-bold">156</div>
+                            <div class="text-gray-300">Trips Planned</div>
+                        </div>
+                        <div class="bg-secondary bg-opacity-20 p-4 rounded-lg">
+                            <div class="text-secondary text-2xl font-bold">98%</div>
+                            <div class="text-gray-300">Client Satisfaction</div>
+                        </div>
+                        <div class="bg-accent bg-opacity-20 p-4 rounded-lg">
+                            <div class="text-accent text-2xl font-bold">24/7</div>
+                            <div class="text-gray-300">Support Available</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Callout Annotations -->
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-4 mt-1">1</div>
+                            <div>
+                                <h3 class="font-heading text-xl font-bold text-gray-900 mb-2">Luxury Cruises</h3>
+                                <p class="text-gray-700">Sail to breathtaking destinations with premium cruise lines and exclusive amenities.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-secondary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-4 mt-1">2</div>
+                            <div>
+                                <h3 class="font-heading text-xl font-bold text-gray-900 mb-2">Resort Getaways</h3>
+                                <p class="text-gray-700">Unwind at world-class resorts with personalized service and unforgettable experiences.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-accent text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-4 mt-1">3</div>
+                            <div>
+                                <h3 class="font-heading text-xl font-bold text-gray-900 mb-2">Small-Group Tours</h3>
+                                <p class="text-gray-700">Discover hidden gems with intimate group experiences and expert local guides.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold mr-4 mt-1">4</div>
+                            <div>
+                                <h3 class="font-heading text-xl font-bold text-gray-900 mb-2">Custom Itineraries</h3>
+                                <p class="text-gray-700">Tailored travel plans designed around your unique preferences and bucket list dreams.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="font-heading text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                        Turning Travel Dreams Into Reality
+                    </h2>
+                    <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                        At A2Z Travel LLC, we believe that travel is more than just visiting new places—it's about creating memories that last a lifetime. Our experienced travel advisors work tirelessly to craft personalized experiences that exceed your expectations.
+                    </p>
+                    <p class="text-lg text-gray-700 mb-8 leading-relaxed">
+                        From the moment you share your travel dreams with us, we handle every detail, ensuring your journey is seamless, memorable, and perfectly tailored to your desires.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center p-4">
+                            <div class="text-3xl font-bold text-primary mb-2">500+</div>
+                            <div class="text-gray-700 font-semibold">Happy Travelers</div>
+                        </div>
+                        <div class="text-center p-4">
+                            <div class="text-3xl font-bold text-primary mb-2">50+</div>
+                            <div class="text-gray-700 font-semibold">Destinations</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="bg-primary bg-opacity-10 rounded-2xl p-8">
+                        <div class="space-y-6">
+                            <div class="flex items-center">
+                                <i class="fas fa-ship text-2xl text-primary mr-4"></i>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">Cruise Specialists</h3>
+                                    <p class="text-gray-700">Expert knowledge of all major cruise lines</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-umbrella-beach text-2xl text-secondary mr-4"></i>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">Resort Experts</h3>
+                                    <p class="text-gray-700">Access to exclusive resort partnerships</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-users text-2xl text-accent mr-4"></i>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">Group Travel</h3>
+                                    <p class="text-gray-700">Small groups for authentic experiences</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-map-marked-alt text-2xl text-primary mr-4"></i>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">Custom Planning</h3>
+                                    <p class="text-gray-700">Personalized itineraries just for you</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section - Centered Minimal -->
+    <section class="py-20 bg-gray-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-8">
+                <img src="logo.png" alt="A2Z Travel LLC" class="h-12 w-auto mx-auto mb-8">
+            </div>
+            
+            <h2 class="font-heading text-4xl md:text-6xl font-bold text-white mb-6">
+                Ready for Your Next Adventure?
+            </h2>
+            
+            <p class="text-xl text-gray-300 mb-12 max-w-2xl mx-auto leading-relaxed">
+                Let us create an unforgettable travel experience tailored just for you. From planning to return, we're with you every step of the way.
+            </p>
+            
+            <button class="bg-primary text-white px-12 py-4 rounded-full text-lg font-semibold hover:bg-opacity-90 transform hover:scale-105 transition-all duration-300 shadow-2xl">
+                Start Planning Today
+                <i class="fas fa-plane ml-3"></i>
+            </button>
+            
+            <div class="mt-12 flex justify-center space-x-8">
+                <div class="text-center">
+                    <div class="text-2xl font-bold text-white mb-1">Free</div>
+                    <div class="text-gray-400">Consultation</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-2xl font-bold text-white mb-1">24/7</div>
+                    <div class="text-gray-400">Support</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-2xl font-bold text-white mb-1">Best</div>
+                    <div class="text-gray-400">Price Guarantee</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand-Centric Hero Footer -->
+    <footer class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Brand Statement -->
+            <div class="text-center mb-12">
+                <h2 class="font-heading text-5xl md:text-6xl font-bold text-gray-900 mb-4">
+                    A2Z Travel LLC
+                </h2>
+                <p class="text-2xl text-gray-700 mb-6">
+                    Your Journey Begins Here
+                </p>
+                <div class="flex justify-center space-x-6">
+                    <a href="#" class="text-gray-600 hover:text-primary text-2xl">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="text-gray-600 hover:text-primary text-2xl">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="text-gray-600 hover:text-primary text-2xl">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-gray-600 hover:text-primary text-2xl">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Footer Content -->
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <h3 class="font-heading text-lg font-bold text-gray-900 mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-700 hover:text-primary">Luxury Cruises</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary">Resort Vacations</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary">Group Tours</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary">Custom Itineraries</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-heading text-lg font-bold text-gray-900 mb-4">Destinations</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-700 hover:text-primary">Caribbean</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary">Mediterranean</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary">Alaska</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary">Europe</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-heading text-lg font-bold text-gray-900 mb-4">Company</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-700 hover:text-primary">About Us</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary">Why Choose Us</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary">Testimonials</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary">Travel Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-heading text-lg font-bold text-gray-900 mb-4">Contact</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-primary mr-3"></i>
+                            <span class="text-gray-700">(555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-primary mr-3"></i>
+                            <span class="text-gray-700">info@a2ztravelllc.com</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-clock text-primary mr-3 mt-1"></i>
+                            <div class="text-gray-700">
+                                <div>Mon-Fri: 9AM-6PM</div>
+                                <div>24/7 Emergency Support</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="border-t border-gray-200 pt-8 text-center">
+                <p class="text-gray-600">
+                    © 2024 A2Z Travel LLC. All rights reserved. | 
+                    <a href="#" class="hover:text-primary">Privacy Policy</a> | 
+                    <a href="#" class="hover:text-primary">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu JavaScript -->
+    <script>
+    // Mobile menu toggle
+    document.addEventListener('DOMContentLoaded', function() {
+      const mobileMenuButton = document.getElementById('mobile-menu-button');
+      const mobileMenu = document.getElementById('mobile-menu');
+
+      if (mobileMenuButton && mobileMenu) {
+        mobileMenuButton.addEventListener('click', function() {
+          mobileMenu.classList.toggle('hidden');
+        });
+      }
+    });
+    </script>
+
+<!-- Version Switcher - Only visible when ?switcher is in URL -->
+<style>
+  .version-switcher-bubble {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 99999;
+    display: none;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  .version-switcher-bubble.active {
+    display: block;
+  }
+
+  /* Toggle button - chat bubble style */
+  .version-toggle-btn {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+
+  .version-toggle-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+  }
+
+  .version-toggle-btn:active {
+    transform: scale(0.95);
+  }
+
+  .version-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background: #ef4444;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+    border: 2px solid white;
+  }
+
+  /* Panel */
+  .version-panel {
+    position: absolute;
+    bottom: 76px;
+    right: 0;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    width: 280px;
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+    pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .version-panel.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: all;
+  }
+
+  .version-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .version-panel-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+  }
+
+  .version-panel-close {
+    background: none;
+    border: none;
+    color: #6b7280;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: all 0.2s;
+  }
+
+  .version-panel-close:hover {
+    background: #f3f4f6;
+    color: #1f2937;
+  }
+
+  .version-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+  }
+
+  .version-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .version-btn {
+    padding: 10px;
+    background: #f9fafb;
+    border: 2px solid #e5e7eb;
+    color: #1f2937;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .version-btn:hover {
+    background: #f3f4f6;
+    border-color: #d1d5db;
+    color: #1f2937;
+  }
+
+  .version-btn.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-color: #667eea;
+    color: white;
+  }
+
+  .version-divider {
+    height: 1px;
+    background: #e5e7eb;
+    margin: 16px 0;
+  }
+
+  .copy-url-btn {
+    width: 100%;
+    padding: 10px 16px;
+    background: #10b981;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .copy-url-btn:hover {
+    background: #059669;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+  }
+
+  .copy-url-btn:active {
+    transform: translateY(0);
+  }
+
+  .copy-url-btn.copied {
+    background: #3b82f6;
+  }
+
+  .copy-url-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* Mobile responsive */
+  @media (max-width: 640px) {
+    .version-switcher-bubble {
+      bottom: 16px;
+      right: 16px;
+    }
+
+    .version-panel {
+      width: calc(100vw - 32px);
+      right: -8px;
+    }
+
+    .version-toggle-btn {
+      width: 56px;
+      height: 56px;
+      font-size: 18px;
+    }
+  }
+</style>
+
+<div class="version-switcher-bubble" id="versionSwitcher">
+  <!-- Toggle Button -->
+  <button class="version-toggle-btn" id="versionToggleBtn" onclick="toggleVersionPanel()">
+    <span id="currentVersionNum">1</span>
+    <span class="version-badge">3</span>
+  </button>
+
+  <!-- Panel -->
+  <div class="version-panel" id="versionPanel">
+    <div class="version-panel-header">
+      <div class="version-panel-title">Design Versions</div>
+      <button class="version-panel-close" onclick="closeVersionPanel()">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+          <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="version-label">Select Version</div>
+    <div class="version-buttons">
+      <button class="version-btn" data-version="1" onclick="switchVersion(1)">V1</button>
+      <button class="version-btn" data-version="2" onclick="switchVersion(2)">V2</button>
+      <button class="version-btn" data-version="3" onclick="switchVersion(3)">V3</button>
+    </div>
+
+    <div class="version-divider"></div>
+
+    <button class="copy-url-btn" onclick="copyCurrentURL()" id="copyUrlBtn">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+      </svg>
+      <span id="copyBtnText">Copy URL</span>
+    </button>
+  </div>
+</div>
+
+<script>
+  // Version switcher functionality
+  (function() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const hasSwitcher = urlParams.has('switcher');
+
+    if (hasSwitcher) {
+      // Show switcher bubble
+      const switcher = document.getElementById('versionSwitcher');
+      switcher.classList.add('active');
+
+      // Get current version from URL or filename
+      let currentVersion = parseInt(urlParams.get('v') || '1', 10);
+
+      // Try to detect version from filename or path
+      // Matches both: index-v2.html (local) and /index-v2 or /-v2 (production)
+      const pathMatch = window.location.pathname.match(/-v([123])(?:\.html)?$/);
+      if (pathMatch) {
+        currentVersion = parseInt(pathMatch[1], 10);
+      }
+
+      // Update UI
+      updateActiveButton(currentVersion);
+      updateVersionNumber(currentVersion);
+    }
+
+    function updateActiveButton(version) {
+      document.querySelectorAll('.version-btn').forEach(btn => {
+        btn.classList.remove('active');
+        if (parseInt(btn.dataset.version) === version) {
+          btn.classList.add('active');
+        }
+      });
+    }
+
+    function updateVersionNumber(version) {
+      const numDisplay = document.getElementById('currentVersionNum');
+      if (numDisplay) {
+        numDisplay.textContent = version;
+      }
+    }
+
+    window.toggleVersionPanel = function() {
+      const panel = document.getElementById('versionPanel');
+      panel.classList.toggle('show');
+    };
+
+    window.closeVersionPanel = function() {
+      const panel = document.getElementById('versionPanel');
+      panel.classList.remove('show');
+    };
+
+    window.switchVersion = function(version) {
+      // Close panel
+      closeVersionPanel();
+
+      const currentPath = window.location.pathname;
+      let newPath;
+
+      if (currentPath.endsWith('.html')) {
+        // Already has .html - just swap the version
+        newPath = currentPath.replace(/(-v[123])?\.html$/, `-v${version}.html`);
+      } else if (currentPath.endsWith('/') || currentPath === '') {
+        // Ends with / or empty - add index-vX.html
+        newPath = `${currentPath}index-v${version}.html`;
+      } else {
+        // No extension, no trailing slash - add -vX.html
+        newPath = `${currentPath}-v${version}.html`;
+      }
+
+      // Preserve query parameters
+      const url = new URL(window.location);
+      url.pathname = newPath;
+      window.location.href = url.toString();
+    };
+
+    window.copyCurrentURL = function() {
+      // Get current page URL and only remove the 'switcher' query parameter
+      const url = new URL(window.location);
+      url.searchParams.delete('switcher');
+
+      // Keep the current filename (with -v1, -v2, -v3) intact
+      const cleanUrl = url.toString();
+
+      // Copy to clipboard
+      navigator.clipboard.writeText(cleanUrl).then(() => {
+        const btn = document.getElementById('copyUrlBtn');
+        const btnText = document.getElementById('copyBtnText');
+
+        // Show success state
+        btn.classList.add('copied');
+        btnText.textContent = 'Copied!';
+
+        // Reset after 2 seconds
+        setTimeout(() => {
+          btn.classList.remove('copied');
+          btnText.textContent = 'Copy URL';
+        }, 2000);
+      }).catch(err => {
+        console.error('Failed to copy URL:', err);
+        alert('Failed to copy URL to clipboard');
+      });
+    };
+
+    // Close panel when clicking outside
+    document.addEventListener('click', function(e) {
+      const panel = document.getElementById('versionPanel');
+      const toggleBtn = document.getElementById('versionToggleBtn');
+
+      if (panel && toggleBtn &&
+          !panel.contains(e.target) &&
+          !toggleBtn.contains(e.target) &&
+          panel.classList.contains('show')) {
+        closeVersionPanel();
+      }
+    });
+  })();
+</script>
+
+<script>
+  // Set current year in copyright footer
+  (function() {
+    const currentYear = new Date().getFullYear();
+    
+    // Function to replace copyright years in text
+    function updateCopyrightYear(text) {
+      // Match common copyright patterns: © 2024, Copyright © 2024, &copy; 2024, etc.
+      return text.replace(/(©|&copy;|Copyright\s+(©|&copy;))\s*\d{4}/gi, function(match) {
+        return match.replace(/\d{4}/, currentYear);
+      }).replace(/\d{4}\s+(©|&copy;)/g, currentYear + ' $1');
+    }
+    
+    // Update footer copyright year
+    const footer = document.querySelector('footer');
+    if (footer) {
+      // Update text content of footer
+      const walker = document.createTreeWalker(
+        footer,
+        NodeFilter.SHOW_TEXT,
+        null,
+        false
+      );
+      
+      let node;
+      while (node = walker.nextNode()) {
+        if (node.textContent.trim()) {
+          const updated = updateCopyrightYear(node.textContent);
+          if (updated !== node.textContent) {
+            node.textContent = updated;
+          }
+        }
+      }
+      
+      // Also update innerHTML for any HTML entities
+      const originalHTML = footer.innerHTML;
+      const updatedHTML = updateCopyrightYear(originalHTML);
+      if (updatedHTML !== originalHTML) {
+        footer.innerHTML = updatedHTML;
+      }
+    }
+    
+    // Also check for copyright in any element with class containing 'copyright' or 'footer'
+    document.querySelectorAll('[class*="copyright"], [class*="footer"]').forEach(function(el) {
+      if (el.textContent && (el.textContent.includes('©') || el.textContent.includes('Copyright'))) {
+        const updated = updateCopyrightYear(el.textContent);
+        if (updated !== el.textContent) {
+          el.textContent = updated;
+        }
+      }
+    });
+  })();
+</script>
+<script>
+  // Axe accessibility checker - add ?axe to URL to run
+  (function() {
+    if (!window.location.search.includes('axe')) return;
+
+    // Load axe-core
+    const script = document.createElement('script');
+    script.src = 'https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.8.3/axe.min.js';
+    script.onload = function() {
+      // Create results panel
+      const panel = document.createElement('div');
+      panel.id = 'axe-panel';
+      panel.style.cssText = 'position:fixed;top:0;right:0;width:400px;max-width:90vw;height:100vh;background:#1a1a2e;color:#eee;font-family:system-ui,sans-serif;font-size:14px;overflow-y:auto;z-index:999999;box-shadow:-4px 0 20px rgba(0,0,0,0.3);';
+
+      panel.innerHTML = '<div style="padding:20px;"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;"><h2 style="margin:0;font-size:18px;">♿ Axe Accessibility Report</h2><button onclick="document.getElementById(\'axe-panel\').remove()" style="background:none;border:none;color:#eee;font-size:24px;cursor:pointer;">×</button></div><div id="axe-status" style="padding:12px;background:#2d2d44;border-radius:8px;">Running accessibility check...</div><div id="axe-results" style="margin-top:16px;"></div></div>';
+      document.body.appendChild(panel);
+
+      // Run axe
+      axe.run(document, {
+        runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'] }
+      }).then(function(results) {
+        const status = document.getElementById('axe-status');
+        const resultsDiv = document.getElementById('axe-results');
+
+        const violations = results.violations || [];
+        const passes = results.passes || [];
+
+        if (violations.length === 0) {
+          status.innerHTML = '<span style="color:#4ade80;">✅ No WCAG 2.2 AA violations found!</span><br><small style="color:#888;">' + passes.length + ' checks passed</small>';
+        } else {
+          status.innerHTML = '<span style="color:#f87171;">❌ ' + violations.length + ' violation(s) found</span><br><small style="color:#888;">' + passes.length + ' checks passed</small>';
+
+          let html = '';
+          violations.forEach(function(v, i) {
+            const impactColors = { critical: '#dc2626', serious: '#f97316', moderate: '#eab308', minor: '#3b82f6' };
+            const color = impactColors[v.impact] || '#888';
+
+            html += '<div style="background:#2d2d44;border-radius:8px;padding:16px;margin-bottom:12px;border-left:4px solid ' + color + ';">';
+            html += '<div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:8px;">';
+            html += '<strong style="color:#fff;">' + (i+1) + '. ' + v.id + '</strong>';
+            html += '<span style="background:' + color + ';color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;text-transform:uppercase;">' + v.impact + '</span>';
+            html += '</div>';
+            html += '<p style="margin:0 0 8px 0;color:#ccc;">' + v.help + '</p>';
+            html += '<details style="margin-top:8px;"><summary style="cursor:pointer;color:#60a5fa;">View ' + v.nodes.length + ' affected element(s)</summary>';
+            html += '<div style="margin-top:8px;font-size:12px;">';
+            v.nodes.forEach(function(node) {
+              html += '<div style="background:#1a1a2e;padding:8px;border-radius:4px;margin-bottom:4px;overflow-x:auto;">';
+              html += '<code style="color:#f472b6;word-break:break-all;">' + node.html.replace(/</g, '&lt;').replace(/>/g, '&gt;').substring(0, 200) + '</code>';
+              if (node.failureSummary) {
+                html += '<p style="margin:8px 0 0 0;color:#fbbf24;">' + node.failureSummary.replace(/\n/g, '<br>') + '</p>';
+              }
+              html += '</div>';
+            });
+            html += '</div></details>';
+            html += '<a href="' + v.helpUrl + '" target="_blank" style="color:#60a5fa;font-size:12px;">Learn more →</a>';
+            html += '</div>';
+          });
+
+          resultsDiv.innerHTML = html;
+        }
+      }).catch(function(err) {
+        document.getElementById('axe-status').innerHTML = '<span style="color:#f87171;">Error: ' + err.message + '</span>';
+      });
+    };
+    document.head.appendChild(script);
+  })();
+</script>
+</body>
+</html>
